@@ -1,0 +1,6 @@
+name = "oeis_A000670"
+version = "0.1.0"
+defaultTargets = ["OeisA000670"]
+
+[[lean_lib]]
+name = "OeisA000670"
